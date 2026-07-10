@@ -1,0 +1,288 @@
+/*==============================
+ GOOGLE FONT
+==============================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#020024,#090979,#00d4ff);
+    color:#fff;
+}
+
+/*==============================
+ HEADER
+==============================*/
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.08);
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+header h1{
+    font-size:35px;
+    color:#fff;
+    font-family:"Tangerine",cursive;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00e5ff;
+}
+
+/*==============================
+ SECTION
+==============================*/
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:35px;
+    color:#00e5ff;
+}
+
+/*==============================
+ HOME
+==============================*/
+
+#home{
+    text-align:center;
+    padding:80px 30px;
+}
+
+#home h2{
+    font-size:55px;
+}
+
+#home p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+#home::after{
+    content:"";
+    display:block;
+    width:120px;
+    height:5px;
+    background:#00e5ff;
+    margin:30px auto;
+    border-radius:50px;
+}
+
+/*==============================
+PROFILE
+==============================*/
+
+#profile{
+    text-align: center;
+}
+
+.profile-container{
+    display: flex;
+    flex-direction: column; /* Foto di atas, informasi di bawah */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 25px;
+}
+
+.profile-photo img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #00e5ff;
+    box-shadow: 0 0 30px rgba(0,229,255,.6);
+    transition: .4s;
+}
+
+.profile-photo img:hover{
+    transform: scale(1.05);
+}
+
+.profile-info{
+    max-width: 600px;
+}
+
+.profile-info p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/*==============================
+ GALERI
+==============================*/
+
+#Galeri ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+    gap:25px;
+    list-style:none;
+}
+
+.foto-card{
+    overflow:hidden;
+    border-radius:20px;
+    background:#fff;
+    color:#222;
+    transition:.4s;
+}
+
+.foto-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,229,255,.5);
+}
+
+.foto-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.foto-card:hover img{
+    transform:scale(1.1);
+}
+
+figcaption{
+    padding:18px;
+    text-align:center;
+}
+
+.caption1{
+    display:none;
+}
+
+/*==============================
+ VIDEO
+==============================*/
+
+#video ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+    list-style:none;
+}
+
+video{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(0,0,0,.5);
+}
+
+/*==============================
+ FOOTER
+==============================*/
+
+footer{
+    background:#000814;
+    text-align:center;
+    padding:35px;
+    margin-top:60px;
+}
+
+footer a{
+    color:#00e5ff;
+    text-decoration:none;
+    margin:0 10px;
+    transition:.3s;
+}
+
+footer a:hover{
+    color:#fff;
+}
+
+/*==============================
+ ANIMASI
+==============================*/
+
+section{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/*==============================
+ RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:20px;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+#home h2{
+    font-size:38px;
+}
+
+.profile-container{
+    flex-direction:column;
+}
+
+.profile-photo img{
+    width:200px;
+    height:200px;
+}
+
+section{
+    padding:25px;
+}
+
+}
